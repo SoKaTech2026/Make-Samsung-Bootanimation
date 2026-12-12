@@ -1,3 +1,4 @@
+[简体中文](README_zh-CN.md)|[English](README.md)
 # How to make Samsung boot animation
 A tutorial to make Samsung boot animation (TouchWiz &amp; OneUI)  
 Video tutorial: [Watch here (Chinese only)](https://www.bilibili.com/video/BV1bkwkewE9k/)
