@@ -1,4 +1,4 @@
-[简体中文](README_zh-CN.md)|[English](README.md)
+[简体中文](README_zh-CN.md)|[English](README.md)|[日本語](README_jp.md)
 # 如何制作三星开机动画
 一份制作三星开机动画（TouchWiz 和 OneUI）的教程  
 视频教程：[在此观看（仅中文）](https://www.bilibili.com/video/BV1bkwkewE9k/)
